@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="./manifest.json">
+
+    <meta name="theme-color" content="#595775">
+
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+
+    <link rel="icon" type="image/png" href="./icons/icon-192.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <title>Kauppalista</title>
+</head>
+
+<body>
+    <main>
+        <h1>Kauppalista</h1>
+
+        <form id="shopping-form" class="input-container">
+            <input type="text" id="item-input" placeholder="Lisää listaan" aria-label="Lisättävä tuote"
+                autocomplete="off" required>
+            <button type="submit" class="add-button">Lisää</button>
+        </form>
+
+        <div class="list-summary">
+            <span id="item-counter" role="status">0 / 0 ostettu</span>
+            <progress id="shopping-progress" value="0" max="1" aria-label="Ostosten eteneminen"></progress>
+        </div>
+
+        <ul id="shopping-list"></ul>
+
+        <p id="empty-message">Kauppalista on tyhjä.</p>
+
+        <button type="button" id="clear-checked" disabled>
+            Poista ostetut tuotteet
+        </button>
+    </main>
+</body>
+
+</html>
